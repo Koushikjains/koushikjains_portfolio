@@ -12,5 +12,5 @@ export const personalData = {
   twitter: 'https://twitter.com',
   stackOverflow: 'https://stackoverflow.com',
   leetcode: "https://leetcode.com/u/Koushik_Jain_S/",
-  resume: "https://drive.google.com/file/d/1d_ume5IhNPffaIvck5yn3GiFBZUldKp5/view?usp=sharing"
+  resume: "https://drive.google.com/file/d/1T5T6NuY4dcROq9sfOCVtoKsIJ0XpMJ1g/view?usp=sharing"
 }
