@@ -36,7 +36,7 @@ function HeroSection() {
         >
           <h1 className="text-3xl font-bold leading-relaxed text-white md:font-extrabold lg:text-[2.6rem] lg:leading-[4rem]">
             Hello, <br />
-            I'm <span className="text-pink-500">{personalData.name}</span>,{' '}
+            I&apos;m <span className="text-pink-500">{personalData.name}</span>,{' '}
             <span className="text-[#16f2b3]">{personalData.designation}</span>.
             <br />
             Building intelligent AI systems &amp; data-driven software solutions.
